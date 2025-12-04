@@ -1,0 +1,153 @@
+/* Base - Estilos predeterminados para elementos HTML */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+h1,
+h2,
+h3 {
+  color: #0056b3;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Layout - Estilos para la estructura principal de la página */
+.l-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.l-header {
+  background-color: #fff;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.l-main {
+  padding: 20px 0;
+}
+
+.l-sidebar {
+  float: right;
+  width: 25%;
+  padding: 20px;
+  background-color: #e9ecef;
+  border-left: 1px solid #ddd;
+}
+
+.l-content {
+  float: left;
+  width: 70%;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.l-footer {
+  clear: both;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Module - Componentes reutilizables e independientes */
+.module-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.module-card__title {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #0056b3;
+}
+
+.module-button {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.module-button:hover {
+  background-color: #0056b3;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* State - Estilos que describen cómo se ve un módulo o layout en un estado particular */
+.is-active {
+  border-color: #007bff;
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.module-button.is-disabled,
+.module-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  color: #666;
+}
+
+.is-hidden {
+  display: none;
+}
+
+/* Theme - Estilos para la apariencia visual */
+/* Ejemplo de un tema oscuro */
+.theme-dark body {
+  background-color: #333;
+  color: #f4f4f4;
+}
+
+.theme-dark h1,
+.theme-dark h2,
+.theme-dark h3 {
+  color: #8ec5ff;
+}
+
+.theme-dark a {
+  color: #61dafb;
+}
+
+.theme-dark .l-header,
+.theme-dark .l-content,
+.theme-dark .l-sidebar {
+  background-color: #444;
+  border-color: #555;
+}
+
+.theme-dark .l-footer {
+  background-color: #222;
+}
+
+.theme-dark .module-card {
+  background-color: #555;
+  border-color: #666;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.theme-dark .module-card__title {
+  color: #8ec5ff;
+}

@@ -1,0 +1,47 @@
+/* BEM: Block, Element, Modifier */
+
+/* BLOQUE */
+
+.card {
+  display: inline-block;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: sans-serif;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ELEMENTOS */
+
+.card__image {
+  width: 100%;
+  height: auto;
+}
+
+.card__content {
+  padding: 15px;
+}
+
+.card__title {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.card__text {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* MODIFICADORES  */
+
+.card--featured {
+  border-color: #007bff;
+  border-width: 2px;
+}
+
+.card__title--highlight {
+  color: #007bff;
+}
